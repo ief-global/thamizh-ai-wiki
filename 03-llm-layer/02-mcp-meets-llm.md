@@ -24,7 +24,7 @@ refusal-to-guess. Neither alone gives a trustworthy Tamil answer.
 
 Because the server also returns clean roots and morpheme splits, it doubles as a
 **de-agglutination layer**: downstream systems (semantic search / RAG pipelines) can index
-வீடு+இற்கு+உள் instead of the shattered fragments of வீட்டிற்குள் — recovering the meaning that
+படி + த் + த் + ஆன் instead of the shattered fragments of படித்தான் — recovering the meaning that
 [token explosion](../01-origin/03-how-llms-read-words.md) destroys.
 
 ## Morphological lift — our north-star metric

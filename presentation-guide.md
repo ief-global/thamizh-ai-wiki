@@ -11,7 +11,7 @@ tables/diagrams directly.
 3. [தமிழ் இலக்கணம் — AI கண்ணோட்டத்தில்](01-origin/02-tamil-grammar-primer.md) (7 min) — the audience's
    home turf; walk மரத்தில் end-to-end. Let *them* correct the AI — it lands the point.
 4. [AI எப்படி சொற்களைப் படிக்கிறது](01-origin/03-how-llms-read-words.md) (5 min) — bead-chain analogy;
-   "in the house" vs வீட்டிற்குள் side by side.
+   "he studied" vs படித்தான் side by side.
 5. [எங்கள் அணுகுமுறை](01-origin/04-our-approach.md) (5 min) — the ask-don't-guess flow; close on
    *நேர்மையான இடைவெளிகள்* (AI that says "தெரியவில்லை") — reliably the most appreciated idea.
 6. **Close (1 min):** the [flywheel](03-llm-layer/03-data-curation.md) in one sentence — "நீங்கள்
