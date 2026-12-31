@@ -10,8 +10,8 @@ input word (e.g. மரத்தில்)
   → normalize            Unicode NFC + Tamil-script validation (open-tamil); reject non-Tamil cleanly
   → knowledge store      SQLite cache — hit? serve with stored provenance
   → on miss: adapters    each source wrapped behind one uniform interface
-       anchors:  ThamizhiMorph FST (flookup) · Tholkappiyam rule table · pinned lexicons/glossaries
-       evolving: Tamil Wiktionary · Indic-To-Pure-Tamil lists · (Aalamaram treebank, planned)
+       anchors:  ThamizhiMorph FST (flookup) · Tholkappiyam rule table · Pavanar–Neelambikai lexicon
+       evolving: Tamil Wiktionary · English Wiktionary (etymology) · (Aalamaram treebank, planned)
   → analysis core        FST-tag → பகுபத உறுப்பு decoder · case → வேற்றுமை mapper
                          origin classifier · attestation filter · authority tagger
   → merge + write back   provenance-tagged claims stored; store grows with use

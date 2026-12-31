@@ -14,6 +14,7 @@ version is known):
 | நன்னூல் (labels only) | the six-part பகுபதம் scheme | classical text |
 | ThamizhiMorph FSTs (pinned commit) | lemma, POS, formation, sandhi | Apache-2.0, cited |
 | Madras Tamil Lexicon (planned pinned snapshot) | meanings | terms under review before shipping |
+| Pavanar–Neelambikai தனித்தமிழ் lexicon (two pinned works, cited by work and leaf) | native equivalents; evidence that a word was treated as borrowed, never its source language | CC0 1.0 per archive.org item metadata |
 | கலைச்சொல் glossaries (planned pinned snapshots) | native equivalents | per-glossary review |
 | Aalamaram treebank (adopted, pending) | morphology cross-checks, eval material | license being verified |
 
@@ -22,7 +23,6 @@ version is known):
 | Source | Grounds | Note |
 |---|---|---|
 | Tamil Wiktionary | meanings, synonyms (சொல்வளம் templates), etymology hints | CC BY-SA — cached locally, never redistributed raw |
-| Indic-To-Pure-Tamil lists (pinned commit) | loanword → equivalent mappings | small & older, but attested; supplemented, not replaced |
 | Loanword datasets | origin evidence | licenses reviewed per set |
 
 ## The provenance record

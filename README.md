@@ -60,6 +60,6 @@ release. Details: [Roadmap & milestones](03-llm-layer/05-roadmap.md).
 ## Credits
 
 Standing on the shoulders of open Tamil-NLP research — chiefly **ThamizhiMorph** (Sarveswaran, Dias &
-Butt 2021), the **ILAKKANAM** benchmark (Univ. of Jaffna, 2025), **open-tamil**, **Indic-To-Pure-Tamil**,
+Butt 2021), the **ILAKKANAM** benchmark (Univ. of Jaffna, 2025), **open-tamil**, the **Pavanar–Neelambikai** lexicon,
 and the **Aalamaram** treebank (WILDRE 2024). Full catalog with licenses:
 [Sources & provenance](02-engineering/05-sources-provenance.md). Code: Apache-2.0.
